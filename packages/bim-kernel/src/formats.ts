@@ -1,0 +1,14 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+/**
+ * `@permitzip/bim-kernel/formats`: the file reader and writer points
+ * (`kernel.import_source` v1, `kernel.export_target` v1), their planners, and
+ * the built-in 3D mesh export targets (`glb`, `obj`, `stl`).
+ * A subpath, not the package root, so the Building Model's first download
+ * doesn't carry them; import and export run on demand.
+ */
+export * from "./import/source-point";
+export * from "./export/target-point";
+export * from "./export/mesh-scene";
+export type { MeshArtifactManifest, MeshExclusion, MeshIdSample, MeshSceneFacts } from "./export/mesh-manifest";
+export * from "./export/mesh-writers";
+export * from "./export/mesh-targets";

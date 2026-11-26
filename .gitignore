@@ -1,0 +1,19 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+coverage/
+dist/
+.next/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.eslintcache
+/tmp/
+.perf-results/
+.fixtures-cache/
+mutinybim-examples/
+.mutinybench/
+
+# Local steel shapes catalogue produced by tools/steel-shapes (never committed)
+/.steel-catalogue/
